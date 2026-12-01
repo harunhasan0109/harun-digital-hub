@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a35">
+<title>HARUN DIGITAL HUB</title>
+<style>
+:root{--navy:#101a35;--navy2:#17264a;--gold:#f2bd55;--cream:#fffaf0;--muted:#aebbd3;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#0c142b,#17264a 55%,#101a35);color:#fff;min-height:100vh}
+button,input{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(12,20,43,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1.4px;color:white;text-decoration:none}.brand span{color:var(--gold)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#dbe4f5;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{padding:76px 0 48px;text-align:center}.eyebrow{display:inline-block;border:1px solid rgba(242,189,85,.45);color:var(--gold);padding:8px 14px;border-radius:30px;font-size:12px;letter-spacing:1.6px;font-weight:bold}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.05;margin:22px 0 14px;letter-spacing:1px}h1 span{color:var(--gold)}.hero p{max-width:680px;margin:0 auto;color:var(--muted);line-height:1.7;font-size:16px}
+.section{padding:34px 0 64px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}.section-head h2{font-size:26px;margin:0}.section-head p{color:var(--muted);margin:8px 0 0;font-size:14px}
+.search{width:min(300px,100%);padding:12px 15px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.08);color:#fff;outline:none}.search::placeholder{color:#aebbd3}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.category{display:block;text-align:left;width:100%;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card);color:white;cursor:pointer;transition:.2s;min-height:190px}.category:hover{transform:translateY(-5px);border-color:rgba(242,189,85,.7);background:rgba(255,255,255,.11)}
+.icon{font-size:34px;margin-bottom:18px}.category h3{margin:0 0 9px;font-size:19px}.category p{margin:0;color:var(--muted);line-height:1.55;font-size:14px}.arrow{display:inline-block;color:var(--gold);font-weight:bold;margin-top:17px;font-size:13px}
+.page{display:none;padding:38px 0 70px}.page.active{display:block}.back{border:1px solid var(--line);background:rgba(255,255,255,.08);color:white;border-radius:10px;padding:10px 14px;cursor:pointer;margin-bottom:24px}.back:hover{border-color:var(--gold)}.page-title{display:flex;align-items:center;gap:16px;margin-bottom:10px}.page-title .icon{margin:0;font-size:38px}.page h2{font-size:30px;margin:0}.page-desc{color:var(--muted);line-height:1.6;margin:0 0 24px}.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.resource{border:1px solid var(--line);border-radius:15px;padding:20px;background:var(--card);display:flex;flex-direction:column;min-height:165px}.resource h3{margin:0 0 8px;font-size:17px}.resource p{margin:0;color:var(--muted);font-size:13px;line-height:1.5;flex:1}.resource a{margin-top:17px;color:var(--gold);text-decoration:none;font-weight:bold;font-size:13px}.resource a:hover{text-decoration:underline}.empty{border:1px dashed rgba(242,189,85,.5);border-radius:15px;padding:24px;color:var(--muted);line-height:1.7}.hint{font-size:12px;color:#91a2c2;margin-top:18px}
+.about{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);text-align:center;line-height:1.7}footer{border-top:1px solid var(--line);padding:22px;text-align:center;color:#91a2c2;font-size:13px}
+@media(max-width:800px){.grid,.resource-grid{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}.search{width:100%}}
+@media(max-width:540px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}nav{gap:14px}.hero{padding:55px 0 32px}.grid,.resource-grid{grid-template-columns:1fr}.category{min-height:0}.section-head h2{font-size:23px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" onclick="showHome();return false">HARUN <span>DIGITAL HUB</span></a>
+    <nav>
+      <a href="#" onclick="showHome();return false">Beranda</a>
+      <a href="#koleksi" onclick="showHome()">Koleksi</a>
+      <a href="#tentang" onclick="showHome()">Tentang</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="home">
+    <div class="hero">
+      <span class="eyebrow">PUSAT SUMBER BELAJAR DIGITAL</span>
+      <h1>HARUN <span>DIGITAL HUB</span></h1>
+      <p>Ruang digital untuk media pembelajaran, aplikasi sekolah, game edukasi, kreativitas berbasis AI, desain, dan perpustakaan digital. Pilih salah satu menu untuk membuka koleksinya.</p>
+    </div>
+    <section class="section" id="koleksi">
+      <div class="section-head">
+        <div><h2>Jelajahi Koleksi</h2><p>Klik menu di bawah ini untuk melihat isi setiap kategori.</p></div>
+        <input class="search" id="search" type="search" placeholder="Cari menu..." aria-label="Cari menu">
+      </div>
+      <div class="grid" id="categoryGrid"></div>
+    </section>
+    <section class="about" id="tentang">
+      <strong style="color:#fff">Tentang HARUN DIGITAL HUB</strong><br>
+      Satu pintu untuk mengakses berbagai sumber dan karya digital pendidikan.
+    </section>
+  </section>
+
+  <section class="page" id="categoryPage">
+    <button class="back" onclick="showHome()">← Kembali ke semua menu</button>
+    <div class="page-title"><div class="icon" id="pageIcon"></div><h2 id="pageTitle"></h2></div>
+    <p class="page-desc" id="pageDescription"></p>
+    <div class="resource-grid" id="resourceGrid"></div>
+    <p class="hint">Catatan: tautan yang tersedia dapat dibuka langsung. Untuk menambahkan koleksi pribadi, ubah daftar tautan pada bagian <b>DATA KOLEKSI</b> di dalam file index.html.</p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> HARUN DIGITAL HUB · Media dan sumber belajar digital</footer>
+
+<script>
+// DATA KOLEKSI
+// Untuk menambah koleksi, salin satu contoh item dan ganti judul, keterangan, serta url.
+// Gunakan url "#" jika tautannya belum tersedia. Jangan lupa simpan perubahan.
+const categories = [
+ {id:"media",icon:"📚",title:"Media Pembelajaran",desc:"Materi, presentasi, video, dan perangkat pembelajaran.",items:[
+  {title:"YouTube Edukasi",desc:"Temukan video pembelajaran untuk kegiatan belajar mengajar.",url:"https://www.youtube.com/"},
+  {title:"Google Slides",desc:"Membuat dan membuka presentasi pembelajaran.",url:"https://slides.google.com/"},
+  {title:"Google Classroom",desc:"Ruang kelas digital untuk membagikan materi dan tugas.",url:"https://classroom.google.com/"}
+ ]},
+ {id:"aplikasi",icon:"🖥️",title:"Aplikasi Sekolah",desc:"Aplikasi dan alat bantu untuk administrasi serta kegiatan sekolah.",items:[
+  {title:"Google Forms",desc:"Membuat formulir, kuis, dan pengumpulan jawaban.",url:"https://forms.google.com/"},
+  {title:"Google Sheets",desc:"Mengolah data siswa, nilai, absensi, dan laporan.",url:"https://sheets.google.com/"},
+  {title:"Google Drive",desc:"Menyimpan dan berbagi dokumen sekolah.",url:"https://drive.google.com/"}
+ ]},
+ {id:"game",icon:"🎮",title:"Game Edukasi",desc:"Permainan interaktif untuk belajar dengan cara menyenangkan.",items:[
+  {title:"Wordwall",desc:"Membuat dan memainkan kuis serta permainan edukatif.",url:"https://wordwall.net/"},
+  {title:"Kahoot!",desc:"Kuis interaktif untuk pembelajaran di kelas.",url:"https://kahoot.com/"},
+  {title:"Quizizz",desc:"Latihan dan kuis pembelajaran interaktif.",url:"https://quizizz.com/"}
+ ]},
+ {id:"ai",icon:"✨",title:"AI Kreatif",desc:"Alat kecerdasan buatan untuk ide, teks, gambar, dan video.",items:[
+  {title:"ChatGPT",desc:"Membantu menyusun ide, materi, soal, dan rancangan pembelajaran.",url:"https://chatgpt.com/"},
+  {title:"Gemini",desc:"Asisten AI untuk mencari ide dan membantu pekerjaan.",url:"https://gemini.google.com/"},
+  {title:"Google Flow",desc:"Ruang kreatif AI untuk membuat adegan dan video.",url:"https://labs.google/fx/tools/flow"}
+ ]},
+ {id:"desain",icon:"🎨",title:"Desain Digital",desc:"Sumber untuk membuat poster, presentasi, dan desain visual.",items:[
+  {title:"Canva",desc:"Membuat poster, presentasi, sertifikat, dan desain.",url:"https://www.canva.com/"},
+  {title:"Adobe Express",desc:"Membuat konten visual dan desain digital.",url:"https://www.adobe.com/express/"},
+  {title:" remove.bg",desc:"Membantu menghapus latar belakang gambar.",url:"https://www.remove.bg/"}
+ ]},
+ {id:"perpustakaan",icon:"📖",title:"Perpustakaan Digital",desc:"Akses bacaan dan sumber referensi digital.",items:[
+  {title:"Perpusnas",desc:"Akses layanan dan koleksi Perpustakaan Nasional RI.",url:"https://www.perpusnas.go.id/"},
+  {title:"Google Books",desc:"Menelusuri buku dan referensi digital.",url:"https://books.google.com/"},
+  {title:"Internet Archive",desc:"Menelusuri koleksi buku dan bahan digital.",url:"https://archive.org/"}
+ ]}
+];
+
+const categoryGrid=document.getElementById("categoryGrid");
+function renderCategories(filter=""){
+ categoryGrid.innerHTML="";
+ categories.filter(c=>(c.title+" "+c.desc).toLowerCase().includes(filter.toLowerCase())).forEach(c=>{
+  const b=document.createElement("button");b.className="category";b.type="button";
+  b.innerHTML=`<div class="icon">${c.icon}</div><h3>${c.title}</h3><p>${c.desc}</p><span class="arrow">BUKA KOLEKSI →</span>`;
+  b.addEventListener("click",()=>openCategory(c.id));categoryGrid.appendChild(b);
+ });
+ if(!categoryGrid.children.length) categoryGrid.innerHTML='<div class="empty">Menu tidak ditemukan. Coba kata pencarian lain.</div>';
+}
+function openCategory(id){
+ const c=categories.find(x=>x.id===id);if(!c)return;
+ document.getElementById("home").style.display="none";
+ const page=document.getElementById("categoryPage");page.classList.add("active");
+ document.getElementById("pageIcon").textContent=c.icon;
+ document.getElementById("pageTitle").textContent=c.title;
+ document.getElementById("pageDescription").textContent=c.desc;
+ const grid=document.getElementById("resourceGrid");grid.innerHTML="";
+ c.items.forEach(item=>{
+  const card=document.createElement("article");card.className="resource";
+  const h=document.createElement("h3");h.textContent=item.title;
+  const p=document.createElement("p");p.textContent=item.desc;
+  const a=document.createElement("a");a.textContent=item.url && item.url!=="#"?"BUKA TAUTAN ↗":"TAUTAN BELUM DIISI";
+  if(item.url && item.url!=="#"){a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";}
+  else {a.href="#";a.addEventListener("click",e=>{e.preventDefault();alert("Tautan untuk koleksi ini belum diisi. Silakan tambahkan URL pada bagian DATA KOLEKSI di file index.html.");});}
+  card.append(h,p,a);grid.appendChild(card);
+ });
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function showHome(){
+ document.getElementById("categoryPage").classList.remove("active");
+ document.getElementById("home").style.display="block";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+document.getElementById("search").addEventListener("input",e=>renderCategories(e.target.value));
+document.getElementById("year").textContent=new Date().getFullYear();
+renderCategories();
+</script>
+</body>
+</html>
